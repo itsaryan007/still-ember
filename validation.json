@@ -1,0 +1,288 @@
+{
+  "render": [
+    {
+      "page": "care.html",
+      "width": 1440,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "cart.html",
+      "width": 1440,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "checkout-demo.html",
+      "width": 1440,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "checkout.html",
+      "width": 1440,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "confirmation.html",
+      "width": 1440,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "corporate.html",
+      "width": 1440,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "finder.html",
+      "width": 1440,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "gifting.html",
+      "width": 1440,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "himalayan-forest.html",
+      "width": 1440,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "ilam-morning.html",
+      "width": 1440,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "index.html",
+      "width": 1440,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "kathmandu-dusk.html",
+      "width": 1440,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "product.html",
+      "width": 1440,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "shop.html",
+      "width": 1440,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "tracking-demo.html",
+      "width": 1440,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "tracking.html",
+      "width": 1440,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "care.html",
+      "width": 390,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "cart.html",
+      "width": 390,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "checkout-demo.html",
+      "width": 390,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "checkout.html",
+      "width": 390,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "confirmation.html",
+      "width": 390,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "corporate.html",
+      "width": 390,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "finder.html",
+      "width": 390,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "gifting.html",
+      "width": 390,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "himalayan-forest.html",
+      "width": 390,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "ilam-morning.html",
+      "width": 390,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "index.html",
+      "width": 390,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "kathmandu-dusk.html",
+      "width": 390,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "product.html",
+      "width": 390,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "shop.html",
+      "width": 390,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "tracking-demo.html",
+      "width": 390,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    },
+    {
+      "page": "tracking.html",
+      "width": 390,
+      "overflow": 0,
+      "missingImages": 0,
+      "errors": [],
+      "failedRequests": []
+    }
+  ],
+  "journeys": [
+    {
+      "name": "Homepage mesh and preview banner",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "name": "Product rotation and bag",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "name": "Gift mesh and mixed bag",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "name": "Sample checkout and confirmation",
+      "pass": true,
+      "errors": []
+    }
+  ],
+  "missingRefs": [],
+  "transport": "set_content, intercepted assets, simulated storage",
+  "localError": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:38355/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:38355/index.html\", waiting until \"load\"\n",
+  "navigationError": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://still-ember.test/index.html\nCall log:\n  - navigating to \"http://still-ember.test/index.html\", waiting until \"load\"\n",
+  "pageErrors": [],
+  "failedRequests": []
+}

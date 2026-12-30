@@ -1,0 +1,1 @@
+SEVisual.mount('candle',()=>({i,size,angle,flame:lit,disabled:$('#stage').dataset.mode==='art'}));SEVisual.room('#room-art',()=>({room,hour,lit:roomLit}));

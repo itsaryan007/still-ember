@@ -1,0 +1,1 @@
+SEVisual.mount('box-art',()=>({items:state.items.slice(),size:state.size,pack:state.pack,lid:state.lid,view:state.view}),{box:true,defaultOn:false});document.querySelector('#art-frame').setAttribute('title','3D geometry preview; select illustration for custom logo and branding placement.');

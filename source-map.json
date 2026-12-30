@@ -1,0 +1,81 @@
+{
+  "index.html": [
+    "css/index-1.css",
+    "js/index-1.js",
+    "js/index-2.js"
+  ],
+  "care.html": [
+    "css/care-1.css",
+    "js/care-1.js"
+  ],
+  "cart.html": [
+    "css/cart-1.css",
+    "js/cart-1.js"
+  ],
+  "checkout-demo.html": [
+    "css/cart-1.css",
+    "js/cart-1.js"
+  ],
+  "checkout.html": [
+    "css/cart-1.css",
+    "js/cart-1.js"
+  ],
+  "confirmation.html": [
+    "css/confirmation-1.css",
+    "js/confirmation-1.js"
+  ],
+  "corporate.html": [
+    "css/corporate-1.css",
+    "js/corporate-1.js",
+    "js/corporate-2.js"
+  ],
+  "finder.html": [
+    "css/finder-1.css",
+    "js/finder-1.js",
+    "js/finder-2.js",
+    "js/finder-3.js"
+  ],
+  "gifting.html": [
+    "css/corporate-1.css",
+    "js/corporate-1.js",
+    "js/gifting-2.js"
+  ],
+  "himalayan-forest.html": [
+    "css/himalayan-forest-1.css",
+    "js/finder-1.js",
+    "js/himalayan-forest-2.js",
+    "js/himalayan-forest-3.js"
+  ],
+  "ilam-morning.html": [
+    "css/himalayan-forest-1.css",
+    "js/finder-1.js",
+    "js/himalayan-forest-2.js",
+    "js/himalayan-forest-3.js"
+  ],
+  "kathmandu-dusk.html": [
+    "css/himalayan-forest-1.css",
+    "js/finder-1.js",
+    "js/himalayan-forest-2.js",
+    "js/himalayan-forest-3.js"
+  ],
+  "product.html": [
+    "css/himalayan-forest-1.css",
+    "js/finder-1.js",
+    "js/himalayan-forest-2.js",
+    "js/himalayan-forest-3.js"
+  ],
+  "shop.html": [
+    "css/shop-1.css",
+    "js/shop-1.js",
+    "js/shop-2.js",
+    "js/shop-3.js"
+  ],
+  "tracking-demo.html": [
+    "css/confirmation-1.css",
+    "js/confirmation-1.js"
+  ],
+  "tracking.html": [
+    "css/confirmation-1.css",
+    "js/confirmation-1.js"
+  ]
+}

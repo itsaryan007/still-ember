@@ -1,0 +1,1 @@
+SEVisual.mount('candle',()=>({i:idx,size:150,angle,flame:burning,glow,quiet}));SEVisual.mount('ch-candle',()=>({i:ch.selected,size:ch.size,angle:ch.angle,flame:false}));SEVisual.svgArt('#feel-art',()=>({file:'mood-'+($('#feel-art').dataset.feeling||'Calm').toLowerCase()}));

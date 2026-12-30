@@ -1,0 +1,1 @@
+SEVisual.mount('studio-candle',()=>({i:selected,size,angle,disabled:!$('#studio').open}));

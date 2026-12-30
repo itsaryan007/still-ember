@@ -1,0 +1,1 @@
+SEVisual.svgArt('#art',()=>({file:state.mood==='Any'?'fingerprint-forest':'mood-'+state.mood.toLowerCase()}));
